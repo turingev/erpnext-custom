@@ -3,6 +3,7 @@ name: Build app and push
 on:
   push:
     branches: ["*"]
+  workflow_dispatch:
 
 concurrency:
   group: ${{ github.ref }}
